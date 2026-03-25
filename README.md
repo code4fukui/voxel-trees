@@ -1,36 +1,41 @@
 # voxel-trees
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-Standalone generator for various types of voxel trees.
+generate voxel trees
 
-Based on [voxel-forest](https://github.com/substack/voxel-forest) by @substack.
+**Live demo**: https://code4fukui.github.io/voxel-trees/
 
-## Features
-- Generates different types of voxel trees, including "subspace", "guybrush", and "fractal" styles
-- Customizable tree parameters such as height, radius, bark and leaf blocks
-- Pluggable "setBlock" function to interface with a voxel engine or other system
+**Version**: 0.1.0
 
-## Usage
+## Technology Stack
 
-Install the package:
 
-```
-npm install voxel-trees
-```
+## Installation & Setup
 
-Then use the `tree` function to generate a tree:
+### Prerequisites
 
-```javascript
-import tree from "voxel-trees";
+- Node.js (v16 or higher)
+- Npm
 
-tree({
-  position: { x: 0, y: 0, z: 0 },
-  setBlock: (pos, type) => {
-    console.log("set", pos, type);
-  },
-  treeType: "fractal",
-});
-```
+### Steps
+
+1. Clone the repository
+
+   ```bash
+   git clone https://github.com/code4fukui/voxel-trees.git
+   cd voxel-trees
+   ```
+
+2. Install dependencies
+
+   ```bash
+   npm install
+   ```
+
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
